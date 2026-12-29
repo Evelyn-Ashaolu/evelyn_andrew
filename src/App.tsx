@@ -118,6 +118,8 @@ const creativeWorkSamples = {
   video: [
     { id: 'video-1', label: 'Video sample 1', src: 'https://www.youtube.com/embed/0m3ms6IIwko', title: 'Evelyn Andrew portfolio video sample 1' },
     { id: 'video-2', label: 'Video sample 2', src: 'https://www.youtube.com/embed/SDAMV3PkhV0', title: 'Evelyn Andrew portfolio video sample 2' },
+    { id: 'video-3', label: 'Video sample 3', src: 'https://www.youtube.com/embed/ik-egp3cH3g', title: 'Evelyn Andrew portfolio video sample 3' },
+    { id: 'video-4', label: 'Video sample 4', src: 'https://www.youtube.com/embed/BQSrXgPQc3Q', title: 'Evelyn Andrew portfolio video sample 4' },
   ],
 }
 
@@ -541,7 +543,7 @@ function CreativeWorkPage() {
                   src={sample.src}
                   title={sample.title}
                   loading="lazy"
-                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                   referrerPolicy="strict-origin-when-cross-origin"
                   allowFullScreen
                 />
